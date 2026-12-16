@@ -227,6 +227,10 @@
 </head>
 <body>
 
+<!-- RECRUITMENT BANNER: hides itself after 11:59 pm Tue 22 Dec 2026 NZDT -->
+<a id="recruitBanner" href="/team/apply/" style="display:block;background:#5b0f0f;color:#fff;text-align:center;padding:11px 20px;font-size:13px;letter-spacing:0.5px;text-decoration:none;font-family:'Lora',Georgia,serif;line-height:1.5;">2027 executive applications are open. Apply by 11:59 pm Tuesday 22 December <span style="color:#C9A84C;font-weight:700;">&rarr; Apply now</span></a>
+<script>(function(){ if (new Date() > new Date('2026-12-22T23:59:00+13:00')) { var b=document.getElementById('recruitBanner'); if(b) b.style.display='none'; } })();</script>
+
 <!-- NAV -->
 <nav class="nav">
   <div class="nav-inner">
